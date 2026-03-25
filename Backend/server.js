@@ -64,7 +64,7 @@ app.use((req,res)=>{
 app.use(errorHandler);
 
 //start server
-const PORT=8005;
+const PORT=process.env.PORT||8005;
 app.listen(PORT,()=>{console.log("server started")});
 
 process.on("unhandledRejection",(err)=>{
